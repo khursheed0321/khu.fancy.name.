@@ -1,0 +1,178 @@
+<<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KHU FANCY NAME - Stylish Font Generator</title>
+
+<meta name="description" content="Create stylish fonts, fancy names, symbols and emojis with KHU FANCY NAME.">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>✨ KHU FANCY NAME ✨</h1>
+
+<p>
+Create Stylish Fonts Instantly
+</p>
+
+</header>
+
+
+
+<nav>
+
+<button onclick="showSection('fonts')">
+🔤 Fonts
+</button>
+
+<button onclick="showSection('symbols')">
+✨ Symbols
+</button>
+
+<button onclick="showSection('emoji')">
+😀 Emoji
+</button>
+
+</nav>
+
+
+
+
+<section class="hero">
+
+
+<h2>
+Enter Your Name
+</h2>
+
+
+<input 
+id="text"
+type="text"
+placeholder="Enter Your Name...">
+
+
+<button onclick="generateFonts()">
+🔥 Generate Stylish Fonts
+</button>
+
+
+</section>
+
+
+
+
+<section id="fonts">
+
+
+<h2>
+Stylish Fonts
+</h2>
+
+
+<div id="results">
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="symbols"
+style="display:none;">
+
+
+<h2>
+Symbols
+</h2>
+
+
+<div id="symbol-box">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section id="emoji"
+style="display:none;">
+
+
+<h2>
+Emoji
+</h2>
+
+
+<div id="emoji-box">
+
+</div>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+© 2026 KHU FANCY NAME
+
+</footer>
+
+
+
+
+<script src="fonts.js"></script>
+
+<script src="symbols.js"></script>
+
+<script src="emoji.js"></script>
+
+<script src="script.js"></script>
+
+
+
+<script>
+
+function showSection(section){
+
+document.getElementById("fonts").style.display="none";
+
+document.getElementById("symbols").style.display="none";
+
+document.getElementById("emoji").style.display="none";
+
+
+document.getElementById(section).style.display="block";
+
+
+}
+
+</script>
+
+
+</body>
+
+</html>
